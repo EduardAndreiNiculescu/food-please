@@ -1,0 +1,6 @@
+{
+  "name": "nibiru-shared",
+  "private": true,
+  "type": "module",
+  "description": "Tipurile și datele mock comune. Copiate în panel/ și app/ de scripts/sync-shared.mjs."
+}

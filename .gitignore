@@ -1,0 +1,26 @@
+# Secrete
+.env
+.env.*
+
+# Dependențe și fișiere generate
+node_modules/
+.expo/
+__pycache__/
+*.pyc
+.claude/
+
+# Descărcări brute (conțin date personale ale unor terți)
+research/**/raw/
+research/**/cache/
+!.env.example
+
+# Server: baza de date locală
+server/data/
+
+# Panou: build-ul (se face cu npm run build)
+panel/dist/
+
+# Firmware: rețeaua și parolele locale
+firmware/**/config.h
+demo/dist/
+.netlify/

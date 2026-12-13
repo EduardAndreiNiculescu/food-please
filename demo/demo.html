@@ -1,0 +1,8 @@
+<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Food, Please! Demo interactiv</title><meta name="theme-color" content="#000000"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/src/demo.css"></head>
+<body><header><a href="/" aria-label="Pagina de start"><img src="/logo.png" alt="Food, Please!"></a>
+<div class="sw" role="group" aria-label="Perspectiva"><button data-v="participant">Participant</button><button data-v="vendor">Vendor</button></div>
+<button id="restart">Restart Demo</button></header>
+<aside id="tour" aria-live="polite"><div class="top"><b id="num"></b><i id="bar"><u></u></i></div><h1 id="ti"></h1><p id="tx"></p><p id="sub"></p><div class="row"><button id="next" class="p"></button><button id="skip"></button></div><p class="mode">Demo Mode: plăți simulate, date de test, sesiune izolată în acest tab.</p></aside>
+<main id="stage"><div id="phone"><iframe id="participant" title="Aplicația participantului"></iframe></div><iframe id="vendor" title="Panoul vendorului"></iframe><div id="boot">Pornesc demo-ul</div></main>
+<section id="end" hidden><div><h1>You&rsquo;ve experienced Food Please.</h1><h2>Comandă. Preparare. Ridicare.</h2><p>Mai puțin timp la cozi. Mai multe oportunități comerciale pentru festival.</p><div class="row"><button class="p" data-e="restart">Restart Demo</button><button data-e="participant">Explore Participant App</button><button data-e="vendor">Explore Vendor Dashboard</button></div></div></section>
+<script type="module" src="/src/demo.js"></script></body></html>

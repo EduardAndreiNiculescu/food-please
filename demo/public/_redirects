@@ -1,0 +1,4 @@
+/panel/*  /panel.html  200
+/demo  /demo.html  200
+/app  /demo?view=participant  302
+/vendor  /demo?view=vendor  302

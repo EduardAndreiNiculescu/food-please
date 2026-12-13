@@ -1,0 +1,31 @@
+@font-face{font-family:Big;src:url(/fonts/BigShoulders-Bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Bric;src:url(/fonts/BricolageGrotesque-Regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Bric;src:url(/fonts/BricolageGrotesque-Bold.woff2);font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden;background:#10002a;color:#fff;font:400 16px/1.4 Bric,system-ui,sans-serif}
+body{height:100dvh;display:grid;grid-template:56px auto minmax(0,1fr)/minmax(0,1fr)}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 12px;background:#000}
+header img{height:30px;width:auto;display:block}
+button{font:700 15px/1.1 Bric,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #ffffff80;background:none;color:#fff;cursor:pointer}
+button:hover{border-color:#fff}button:focus-visible,a:focus-visible{outline:3px solid #ff7ee0;outline-offset:2px}
+button.p{background:#fff;color:#000;border-color:#fff}button:disabled{opacity:.55}
+header button{font-size:14px;padding:8px 12px}#restart{border-color:transparent;text-decoration:underline;text-underline-offset:3px;padding:8px 4px}
+.sw{display:flex;border-radius:999px;background:#2a1148}.sw button{border:0}.sw button[aria-pressed=true]{background:#fff;color:#000}
+#tour{padding:10px 14px 12px;background:#2a0a55}
+#tour .top{display:flex;align-items:center;gap:10px;font-size:14px}#bar{flex:1;height:4px;border-radius:2px;background:#ffffff38;overflow:hidden}#bar u{display:block;height:100%;background:#ff7ee0;transition:width .3s}
+#tour h1{font:700 24px/1.05 Big,Impact,sans-serif;text-transform:uppercase;margin:6px 0 3px;letter-spacing:.01em}
+#tour p{font-size:15px;line-height:1.35}#sub{color:#ffc4f1;margin-top:3px}#sub:empty{display:none}
+.row{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}.mode{display:none}
+#stage{position:relative;min-height:0;background:#000}
+#phone,iframe,#boot{position:absolute;inset:0;width:100%;height:100%;border:0}
+#vendor{background:#000}.off{visibility:hidden}
+#boot{display:grid;place-items:center;background:#000;font-size:18px}
+#end{position:fixed;inset:0;z-index:9;overflow:auto;display:grid;align-items:center;padding:28px;background:linear-gradient(90deg,#000 10%,#000b),url(/festival.jpg) center/cover #000}
+#end h1{font:700 clamp(44px,9vw,104px)/.92 Big,Impact,sans-serif;text-transform:uppercase;max-width:11ch}
+#end h2{font:700 clamp(24px,4vw,42px)/1.1 Big,Impact,sans-serif;text-transform:uppercase;margin:18px 0 8px;color:#ff9fe9}
+#end p{font-size:19px;max-width:40ch}#end .row{margin-top:26px}#end button{min-height:52px;padding:10px 22px}
+@media(max-width:600px){#end .row{flex-direction:column}header img{height:24px}header button{padding:8px 10px}}
+@media(min-width:1000px){
+body{grid-template:64px minmax(0,1fr)/340px minmax(0,1fr)}header{grid-column:1/-1;padding:0 24px}header img{height:36px}
+#tour{padding:28px 24px;overflow:auto}#tour h1{font-size:44px;margin:22px 0 12px}#tour p{font-size:18px}#sub{margin-top:14px}#tour .row{margin-top:24px}#tour .mode{display:block;font-size:14px;color:#dccdf0;margin-top:34px}
+#stage{background:#10002a}#phone{width:400px;height:min(844px,calc(100% - 32px));inset:50% auto auto 50%;transform:translate(-50%,-50%);border:9px solid #000;border-radius:44px;overflow:hidden;box-shadow:0 0 0 2px #5a3a80}}
